@@ -1,12 +1,14 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+<img width="1913" height="977" alt="GHBanner" src="./preview.png" />
 </div>
 
-# Run and deploy your AI Studio app
+# Run and deploy : CodeProff
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/5b75e414-b104-4e51-8b3b-a1b0736aaf47
+Download Metamask app : https://metamask.io/download
+
+Or Extension from your prefferred browser : https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en&pli=1
 
 ## Run Locally
 
@@ -19,11 +21,13 @@ View your app in AI Studio: https://ai.studio/apps/5b75e414-b104-4e51-8b3b-a1b07
 3. Run the app:
    `npm run dev`
 4. Don't forget to use `npm install --save-dev @types/react @types/react-dom` | TypeScript needs to know how to handle JSX.
+
+# --------------------------------
+
 5. Run Ganache `npx ganache --port 8545 --chain.chainId 1337 --wallet.defaultBalance 1000`
 6. Run Server `npm run server`
 
-
-# --------------------------------
+<!-- OR YOU CAN -->
 
 1. (Terminal 1 - NEW window) | Open a brand new PowerShell window:
 `ganache --port 8545 --chain.chainId 1337 --wallet.defaultBalance 1000`
