@@ -8,18 +8,18 @@
 
 /* CSS for scrollbar */
   ::-webkit-scrollbar {
-    width: 4px; /* Width of the scrollbar */
+    width: 4px;
   }
 
   ::-webkit-scrollbar-track {
-    background-color: #101010ed; /* Background color of the track */
+    background-color: #101010ed;
   }
 
   ::-webkit-scrollbar-thumb { 
     background-color: rgba(97, 95, 255, 1); /* Color of the scrollbar thumb */
-    border-radius: 4px; /* Rounded corners of the thumb */
+    border-radius: 4px; 
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background-color: rgba(187, 189, 188, 1); /* Color of the thumb on hover */
+    background-color: rgba(187, 189, 188, 1); 
   }
