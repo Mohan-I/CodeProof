@@ -16,7 +16,7 @@
   }
 
   ::-webkit-scrollbar-thumb { 
-    background-color: rgba(97, 95, 255, 1); /* Color of the scrollbar thumb */
+    background-color: rgba(97, 95, 255, 1); 
     border-radius: 4px; 
   }
 

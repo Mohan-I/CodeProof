@@ -1,6 +1,6 @@
 <div align="center">
   <img width="1913" height="977" alt="CodeProff Banner" src="./preview.png" />
-  <h1></> CodeProff</h1>
+  <h1></> CodeProof</h1>
   <p>A full-stack Web3 application integrated with Gemini AI.</p>
 </div>
 
@@ -30,7 +30,7 @@ Create a `.env.local` file in the root directory and add your API key:
 GEMINI_API_KEY=your_actual_key_here
 
 
-# Run and deploy : CodeProff
+# Run and deploy : CodeProof
 
 This contains everything you need to run your app locally.
 
