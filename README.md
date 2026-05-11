@@ -7,7 +7,13 @@
 ---
 
 ## 📖 Overview
-CodeProff is a decentralized application that leverages **Gemini AI** and **Blockchain technology** to provide [insert brief description of what the app actually does, e.g., AI-powered smart contract auditing].
+CodeProof is a decentralized application that leverages **Gemini AI** and **Blockchain technology** to provide [insert brief description of what the app actually does, e.g., AI-powered smart contract auditing].
+
+<p>
+    <img src="https://img.shields.io/badge/Status-Active-9333ea?style=for-the-badge" alt="Status" />
+    <img src="https://img.shields.io/badge/Blockchain-Ethereum-6366f1?style=for-the-badge" alt="Blockchain" />
+    <img src="https://img.shields.io/badge/AI-Gemini_Pro-a855f7?style=for-the-badge" alt="AI" />
+  </p>
 
 ## 🛠 Tech Stack
 * **Frontend:** React, Vite, TypeScript
@@ -92,3 +98,12 @@ Common Fixes
 MetaMask: Ensure your MetaMask is connected to Localhost 8545 with Chain ID 1337.
 
 Vite Errors: If npx vite fails, ensure your Node version is up to date and dependencies are fully installed.
+
+---
+
+🛠️ Troubleshooting & Support
+
+[!TIP] MetaMask Connection: Always ensure your wallet is set to the Localhost 8545 network with Chain ID 1337. 
+If transactions fail, try "Resetting" your account in MetaMask Advanced Settings.
+
+Vite Errors: If the frontend fails to start, verify your TypeScript types: npm install @types/node --save-dev.API Issues: Ensure your GEMINI_API_KEY is active and has sufficient quota.

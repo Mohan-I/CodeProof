@@ -1,4 +1,3 @@
-// App.tsx - Clean version
 import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { ethers } from 'ethers';
@@ -47,7 +46,7 @@ export default function App() {
         const provider = new ethers.BrowserProvider(window.ethereum);
         const accounts = await provider.send("eth_requestAccounts", []);
         setUser(prev => ({ ...prev, address: accounts[0], connected: true }));
-        
+
         // Get balance
         const balance = await provider.getBalance(accounts[0]);
         setUser(prev => ({ ...prev, balance: ethers.formatEther(balance) }));
@@ -74,19 +73,19 @@ export default function App() {
       alert('Please connect your wallet first');
       return;
     }
-    
+
     try {
       const response = await fetch('http://localhost:3002/api/faucet', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ userAddress: user.address })
       });
-      
+
       const data = await response.json();
-      
+
       if (data.success) {
         alert(`✅ ${data.message}\nTransaction: ${data.transactionHash.slice(0, 10)}...`);
-        
+
         // Refresh balance
         if (window.ethereum) {
           const provider = new ethers.BrowserProvider(window.ethereum);

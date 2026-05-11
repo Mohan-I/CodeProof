@@ -1,4 +1,3 @@
-// src/components/FilterBar.tsx
 import React from 'react';
 import { Search, Filter, X, TrendingUp, Clock, Award } from 'lucide-react';
 import { cn } from '../lib/utils';
