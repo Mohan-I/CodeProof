@@ -1,0 +1,124 @@
+To make your dashboard dynamic and secure while using MongoDB for the backend, you need a robust setup that handles data aggregation for your charts and strictly controls who can modify "prices" and "problems."
+
+Since you are using **Node.js/Express** and your code snippet looks like it uses **Prisma** (based on the `findMany` and `update` syntax), we’ll stick to that flow.
+
+---
+
+## 1. Schema Setup: Dynamic Pricing & Problems
+
+To make dashboards dynamic, your database must store historical data or categories. In your `schema.prisma` (or MongoDB equivalent), ensure you track timestamps and reward/price values.
+
+```prisma
+// Example Schema for Problems with Rewards (Prices)
+model Problem {
+  id          String   @id @default(auto()) @map("_id") @db.ObjectId
+  title       String
+  difficulty  String   // 'Easy', 'Medium', 'Hard'
+  reward      Float    // This drives your dynamic pricing/distribution
+  badge       String   // SBT identifier
+  category    String   // 'Logic', 'Security', 'Gas'
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+```
+
+---
+
+## 2. Dynamic Charts: Aggregation API
+
+Your current routes get individual data points. To drive a **Chart.js** or **Recharts** dashboard, you need aggregated data (e.g., "How many problems solved per day?" or "Rewards distributed per category").
+
+Add a **Stats** route to your `admin.js`:
+
+```javascript
+// Get stats for dynamic charts
+router.get('/stats', async (req, res) => {
+  try {
+    const totalProblems = await db.problems.count();
+    
+    // Aggregation: Group problems by difficulty for a Pie Chart
+    const difficultyDist = await db.problems.groupBy({
+      by: ['difficulty'],
+      _count: { _all: true }
+    });
+
+    // Aggregation: Sum of rewards for a Bar Chart
+    const totalRewards = await db.problems.aggregate({
+      _sum: { reward: true }
+    });
+
+    res.json({
+      totalProblems,
+      difficultyDist,
+      totalRewards: totalRewards._sum.reward
+    });
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+});
+
+```
+
+---
+
+## 3. Implementation of Security (Critical)
+
+In your screenshot, the `admin.js` routes are **unprotected**. This means anyone with the URL could delete your problems. You must implement **JWT (JSON Web Token)** and **Admin Verification**.
+
+### A. The Middleware
+
+Create a `middleware/auth.js` to check if the user is an admin before allowing the request to hit the database.
+
+```javascript
+const verifyAdmin = (req, res, next) => {
+  const token = req.headers['authorization'];
+  if (!token) return res.status(401).send("Access Denied");
+
+  try {
+    // 1. Verify JWT Token
+    // 2. Check if the user wallet address matches your Admin Address
+    const isAdmin = checkAdminStatus(token); 
+    if (!isAdmin) return res.status(403).send("Admin Privileges Required");
+    next();
+  } catch (err) {
+    res.status(400).send("Invalid Token");
+  }
+};
+
+```
+
+### B. Applying Security to Routes
+
+Apply this to any route that **writes** data:
+
+```javascript
+// Only Admins can Update Problem Prices/Data
+router.put('/problems/:id', verifyAdmin, async (req, res) => {
+  // ... existing code ...
+});
+
+```
+
+---
+
+## 4. Frontend Integration: Fetching to Charts
+
+In your React dashboard, use a `useEffect` to fetch the `/admin/stats` data.
+
+1. **State Management:** Store the stats in a state: `const [stats, setStats] = useState(null)`.
+2. **Mapping to Chart:** Pass `stats.difficultyDist` directly to a Pie Chart component.
+3. **Dynamic Update:** When you update a "Price" or "Reward" via your `PUT` route, trigger a refresh of the stats so the dashboard updates instantly.
+
+---
+
+## 5. Directory Structure Review
+
+Looking at your `src` folder:
+
+* **Backend Code:** Keep your `server.ts` and `routes/` in a separate `/server` folder or at the root (as you have it) to avoid mixing frontend React code with backend Node code.
+* **Env Variables:** Store your `MONGODB_URI` and `JWT_SECRET` in `.env`. **Never** commit this file to GitHub.
+
+**Would you like me to show you how to set up the JWT login specifically for a Web3 wallet (Admin login via signature)?**
+
+    // "lint": "tsc --noEmit",
