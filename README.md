@@ -100,6 +100,7 @@ MetaMask: Ensure your MetaMask is connected to Localhost 8545 with Chain ID 1337
 Vite Errors: If npx vite fails, ensure your Node version is up to date and dependencies are fully installed.
 
 ---
+```
 
 🛠️ Troubleshooting & Support
 
