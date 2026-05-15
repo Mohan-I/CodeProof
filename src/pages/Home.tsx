@@ -1,15 +1,15 @@
 import React from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { 
-  ShieldCheck, 
-  Trophy, 
-  Cpu, 
-  Zap, 
-  ArrowRight, 
-  Github, 
-  Sparkles, 
-  Code2, 
+import {
+  ShieldCheck,
+  Trophy,
+  Cpu,
+  Zap,
+  ArrowRight,
+  Github,
+  Sparkles,
+  Code2,
   BadgeCheck,
   Clock,
   Users,
@@ -32,7 +32,7 @@ export const Home = () => {
   return (
     <div className="space-y-32 py-20 overflow-hidden">
       {/* Hero Section */}
-      <motion.section 
+      <motion.section
         className="relative"
         style={{ opacity, scale }}
       >
@@ -40,7 +40,7 @@ export const Home = () => {
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[800px] bg-gradient-to-b from-indigo-500/20 via-purple-500/10 to-transparent blur-[120px] -z-10" />
         <div className="absolute top-20 right-10 w-72 h-72 bg-cyan-500/20 rounded-full blur-[100px] -z-10" />
         <div className="absolute bottom-0 left-10 w-96 h-96 bg-indigo-600/20 rounded-full blur-[120px] -z-10" />
-        
+
         <div className="max-w-5xl mx-auto text-center px-4 space-y-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -52,8 +52,8 @@ export const Home = () => {
             <span className="w-1 h-1 rounded-full bg-indigo-400" />
             <Sparkles className="w-3.5 h-3.5" />
           </motion.div>
-          
-          <motion.h1 
+
+          <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
@@ -62,32 +62,32 @@ export const Home = () => {
             Code is <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-indigo-400">Proof</span>.<br />
             Skill is <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">Wealth</span>.
           </motion.h1>
-          
-          <motion.p 
+
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
             className="text-white/40 text-xl md:text-2xl font-medium max-w-2xl mx-auto leading-relaxed"
           >
-            The ultimate meritocracy for developers. Solve complex algorithms, 
-            receive real-time validation from our zk-Oracle, and earn 
+            The ultimate meritocracy for developers. Solve complex algorithms,
+            receive real-time validation from our zk-Oracle, and earn
             instant crypto bounties.
           </motion.p>
-          
-          <motion.div 
+
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
             className="flex flex-wrap items-center justify-center gap-6 pt-10"
           >
-            <Link 
+            <Link
               to="/challenges"
               className="group px-10 py-5 bg-gradient-to-r from-white to-indigo-100 text-black font-black uppercase tracking-widest rounded-2xl hover:shadow-2xl hover:shadow-indigo-500/30 transition-all active:scale-95 flex items-center gap-3"
             >
               Start Coding
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Link>
-            <Link 
+            <Link
               to="/instructions"
               className="px-10 py-5 bg-white/5 backdrop-blur-sm border border-white/10 text-white font-black uppercase tracking-widest rounded-2xl hover:bg-white/10 hover:border-white/20 transition-all"
             >
@@ -96,7 +96,7 @@ export const Home = () => {
           </motion.div>
 
           {/* Trust Badges */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4 }}
@@ -128,7 +128,7 @@ export const Home = () => {
             <Target className="w-3 h-3" />
             Active Bounties
           </motion.div>
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -210,13 +210,13 @@ export const Home = () => {
           ))}
         </div>
 
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           className="text-center mt-10"
         >
-          <Link 
+          <Link
             to="/challenges"
             className="inline-flex items-center gap-2 text-white/40 hover:text-white transition-colors font-medium"
           >
@@ -234,7 +234,7 @@ export const Home = () => {
             { icon: Trophy, label: "Total Bounties", value: "420.5 ETH", desc: "Distributed automatically via smart contract oracles.", trend: "~$850k USD", color: "from-yellow-400 to-orange-400" },
             { icon: Cpu, label: "L2 Protocol", value: "0.1s", desc: "Near-instant verification through our custom execution layer.", trend: "Finality in < 1s", color: "from-cyan-400 to-blue-400" }
           ].map((stat, i) => (
-            <motion.div 
+            <motion.div
               key={i}
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -272,7 +272,7 @@ export const Home = () => {
             <Code2 className="w-3 h-3" />
             Simple Process
           </motion.div>
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -323,7 +323,7 @@ export const Home = () => {
               <Award className="w-3 h-3" />
               Top Performers
             </motion.div>
-            <motion.h2 
+            <motion.h2
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -387,7 +387,7 @@ export const Home = () => {
             <Star className="w-3 h-3" />
             Community Voices
           </motion.div>
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -461,7 +461,7 @@ export const Home = () => {
 
       {/* CTA Section */}
       <section className="max-w-5xl mx-auto px-4 pb-20">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
@@ -474,7 +474,7 @@ export const Home = () => {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.1),transparent)] opacity-50" />
           <div className="absolute top-0 right-0 w-64 h-64 bg-indigo-500/30 rounded-full blur-[100px]" />
           <div className="absolute bottom-0 left-0 w-64 h-64 bg-purple-500/30 rounded-full blur-[100px]" />
-          
+
           <div className="relative z-10 space-y-6">
             <motion.div
               animate={{ rotate: 360 }}
@@ -488,18 +488,18 @@ export const Home = () => {
               your <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">worth</span>?
             </h2>
             <p className="text-indigo-100/60 text-lg font-medium max-w-xl mx-auto">
-              Connect your wallet, pick a bounty, and let the code do the talking. 
+              Connect your wallet, pick a bounty, and let the code do the talking.
               No resumes, just pure execution.
             </p>
             <div className="flex flex-wrap justify-center gap-4 pt-4">
-              <Link 
+              <Link
                 to="/challenges"
                 className="px-8 py-4 bg-white text-black font-black uppercase tracking-[0.1em] rounded-xl hover:bg-white/90 transition-all shadow-2xl shadow-white/20 flex items-center gap-2"
               >
                 Start Building
                 <ArrowRight className="w-4 h-4" />
               </Link>
-              <Link 
+              <Link
                 to="/docs"
                 className="px-8 py-4 bg-white/10 backdrop-blur-sm border border-white/20 text-white font-black uppercase tracking-[0.1em] rounded-xl hover:bg-white/20 transition-all flex items-center gap-2"
               >

@@ -122,3 +122,6 @@ Looking at your `src` folder:
 **Would you like me to show you how to set up the JWT login specifically for a Web3 wallet (Admin login via signature)?**
 
     // "lint": "tsc --noEmit",
+
+
+Backend - developing on PGSQL

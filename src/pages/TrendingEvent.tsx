@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { 
-  Shield, 
-  Coins, 
-  Award, 
-  Zap, 
-  Code2, 
+import {
+  Shield,
+  Coins,
+  Award,
+  Zap,
+  Code2,
   Link as LinkIcon,
   Wallet,
   Trophy,
@@ -136,7 +136,7 @@ export const TrendingEvent = () => {
         <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 via-purple-500/5 to-pink-500/10" />
         <div className="absolute top-20 left-10 w-72 h-72 bg-indigo-500/30 rounded-full blur-[100px]" />
         <div className="absolute bottom-20 right-10 w-72 h-72 bg-purple-500/30 rounded-full blur-[100px]" />
-        
+
         <div className="max-w-7xl mx-auto px-4 py-20 text-center relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -146,8 +146,8 @@ export const TrendingEvent = () => {
             <BookOpen className="w-3.5 h-3.5 text-indigo-400" />
             <span className="text-[10px] font-black uppercase tracking-[0.2em] text-indigo-400">Platform Guide v2.0</span>
           </motion.div>
-          
-          <motion.h1 
+
+          <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
@@ -158,14 +158,14 @@ export const TrendingEvent = () => {
               Code Arena
             </span>
           </motion.h1>
-          
-          <motion.p 
+
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
             className="text-white/40 text-xl font-medium max-w-2xl mx-auto"
           >
-            Your complete guide to earning crypto rewards, building on-chain credentials, 
+            Your complete guide to earning crypto rewards, building on-chain credentials,
             and joining the world's first trustless coding platform.
           </motion.p>
         </div>
@@ -217,7 +217,7 @@ export const TrendingEvent = () => {
               className="group relative p-6 bg-gradient-to-br from-white/[0.03] to-transparent border border-white/10 rounded-2xl hover:border-indigo-500/30 transition-all"
             >
               <div className={`absolute inset-0 bg-gradient-to-r ${step.color} opacity-0 group-hover:opacity-5 rounded-2xl transition-opacity`} />
-              
+
               <div className="relative z-10">
                 <div className={`w-12 h-12 rounded-xl bg-gradient-to-r ${step.color} p-2.5 mb-4`}>
                   <step.icon className="w-full h-full text-white" />
@@ -282,8 +282,8 @@ export const TrendingEvent = () => {
                     Real-World Impact
                   </h3>
                   <p className="text-white/60 leading-relaxed mb-6">
-                    "CodeProof changed how I approach technical interviews. The challenges 
-                    are exactly what FAANG companies ask, and the on-chain credentials 
+                    "CodeProof changed how I approach technical interviews. The challenges
+                    are exactly what FAANG companies ask, and the on-chain credentials
                     helped me land my dream job at a top Web3 company."
                   </p>
                   <div className="flex items-center gap-3 p-4 bg-white/5 rounded-xl">
@@ -302,8 +302,8 @@ export const TrendingEvent = () => {
                     Enterprise Adoption
                   </h3>
                   <p className="text-white/60 leading-relaxed mb-6">
-                    "We've reduced our technical screening time by 80% using CodeProof. 
-                    The verified credentials give us confidence in candidates' abilities 
+                    "We've reduced our technical screening time by 80% using CodeProof.
+                    The verified credentials give us confidence in candidates' abilities
                     before the first interview."
                   </p>
                   <div className="flex items-center gap-3 p-4 bg-white/5 rounded-xl">
@@ -390,7 +390,7 @@ export const TrendingEvent = () => {
         <div className="relative p-12 rounded-3xl overflow-hidden bg-gradient-to-r from-indigo-600/20 via-purple-600/10 to-pink-600/20 border border-indigo-500/30">
           <div className="absolute top-0 right-0 w-64 h-64 bg-indigo-500/20 rounded-full blur-[100px]" />
           <div className="absolute bottom-0 left-0 w-64 h-64 bg-purple-500/20 rounded-full blur-[100px]" />
-          
+
           <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
             <div className="flex-1">
               <div className="flex items-center gap-3 mb-4">
@@ -400,7 +400,7 @@ export const TrendingEvent = () => {
                 </h2>
               </div>
               <p className="text-white/60 text-lg leading-relaxed mb-6">
-                Every challenge you solve mints a permanent, non-transferable NFT that proves 
+                Every challenge you solve mints a permanent, non-transferable NFT that proves
                 your skills on-chain. Build a verifiable reputation that follows you anywhere.
               </p>
               <div className="flex flex-wrap gap-3">
@@ -436,13 +436,13 @@ export const TrendingEvent = () => {
             Join thousands of developers already earning rewards and building their on-chain reputation
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
-            <button 
+            <button
               onClick={() => window.location.href = '/challenges'}
               className="px-8 py-4 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-xl font-black text-sm uppercase tracking-wider hover:from-indigo-600 hover:to-purple-600 transition-all"
             >
               Browse Challenges
             </button>
-            <button 
+            <button
               onClick={() => window.open('https://discord.gg/codeproof', '_blank')}
               className="px-8 py-4 bg-white/5 border border-white/10 rounded-xl font-black text-sm uppercase tracking-wider hover:bg-white/10 transition-all flex items-center gap-2"
             >
