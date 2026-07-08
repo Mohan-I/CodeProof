@@ -144,7 +144,7 @@ export const TrendingEvent = () => {
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 mb-6"
           >
             <BookOpen className="w-3.5 h-3.5 text-indigo-400" />
-            <span className="text-[10px] font-black uppercase tracking-[0.2em] text-indigo-400">Platform Guide v2.0</span>
+            <span className="text-[10px] font-black uppercase tracking-[0.2em] text-indigo-400">Platform Guide v2.1</span>
           </motion.div>
 
           <motion.h1

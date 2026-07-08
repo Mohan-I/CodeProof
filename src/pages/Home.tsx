@@ -48,7 +48,7 @@ export const Home = () => {
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-indigo-400 text-xs font-black uppercase tracking-[0.2em] backdrop-blur-sm"
           >
             <Zap className="w-3.5 h-3.5" />
-            Decentralized Proof-of-Skill v2.0
+            Decentralized Proof-of-Skill v2.1
             <span className="w-1 h-1 rounded-full bg-indigo-400" />
             <Sparkles className="w-3.5 h-3.5" />
           </motion.div>
@@ -57,17 +57,17 @@ export const Home = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-7xl md:text-8xl lg:text-9xl font-black tracking-tighter leading-[0.9] uppercase"
+            className="text-4xl md:text-6xl lg:text-8xl font-black tracking-tighter leading-[0.9] uppercase"
           >
             Code is <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-indigo-400">Proof</span>.<br />
-            Skill is <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">Wealth</span>.
+            Skill is <br /><span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">Wealth</span>.
           </motion.h1>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="text-white/40 text-xl md:text-2xl font-medium max-w-2xl mx-auto leading-relaxed"
+            className="text-white/40 text-md md:text-2xl font-medium max-w-2xl mx-auto leading-relaxed"
           >
             The ultimate meritocracy for developers. Solve complex algorithms,
             receive real-time validation from our zk-Oracle, and earn

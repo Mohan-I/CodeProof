@@ -278,7 +278,7 @@ export const AdminDashboard = () => {
             </div>
             <div className="flex items-center gap-4">
               <div className="px-3 py-1.5 bg-green-500/20 rounded-full border border-green-500/30">
-                <span className="text-[10px] font-black text-green-400">LIVE • v2.0</span>
+                <span className="text-[10px] font-black text-green-400">LIVE • v2.1</span>
               </div>
               <button
                 onClick={() => window.location.href = '/'}
