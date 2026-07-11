@@ -44,6 +44,27 @@ Download Metamask app : https://metamask.io/download
 
 Or Extension from your prefferred browser : https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en&pli=1
 
+## Server Wallet Setup Flow Diagram
+
+```
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         USER WALLET CREATION FLOW                           │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────┐     ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
+│  1. Admin    │───▶│  2. Admin    │────▶│  3. Backend  │────▶│  4. New     │
+│  Opens       │     │  Clicks      │     │  Creates     │     │  Wallet      │
+│  Dashboard   │     │  "Register"  │     │  Wallet      │     │  Generated   │
+└──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘
+                                                                     │
+                                                                     ▼
+┌──────────────┐     ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
+│  8. User     │◀───│  7. Return   │◀────│  6. Save to  │◀───│  5. Wallet   │
+│  Can Now     │     │  Private Key │     │  Database    │     │  Info (Key,  │
+│  Use Wallet  │     │  to Admin    │     │              │     │  Address)    │
+└──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘
+```
+
 ## Run Locally
 
 **Prerequisites:**  Node.js
