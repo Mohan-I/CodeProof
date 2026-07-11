@@ -107,6 +107,36 @@ curl http://localhost:3002/api/admin/balance
 
 ---
 
+## Complete User Journey Visualization
+
+```
+
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                           USER WALLET JOURNEY                                  │
+└────────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────┐    ┌─────────────┐    ┌─────────────┐    ┌─────────────┐
+│ 1. Admin    │    │ 2. Admin    │    │ 3. Backend  │    │ 4. Wallet   │
+│ Registers   │──▶│ Fills Form  │───▶│ Creates     │──▶│ Generated   │
+│ User        │    │             │    │ Wallet      │    │             │
+└─────────────┘    └─────────────┘    └─────────────┘    └─────────────┘
+                                                                  │
+                                                                  ▼
+┌─────────────┐    ┌─────────────┐    ┌─────────────┐    ┌─────────────┐
+│ 8. User     │    │ 7. User     │    │ 6. Admin    │    │ 5. Wallet   │
+│ Earns ETH   │◀──│ Submits     │◀───│ Shares      │◀──│ Info Saved  │
+│ Rewards     │    │ Solution    │    │ Wallet Info │    │ in Database │
+└─────────────┘    └─────────────┘    └─────────────┘    └─────────────┘
+       │
+       ▼
+┌─────────────┐
+│ 9. User     │
+│ Can Track   │
+│ Balance &   │
+│ Transactions│
+└─────────────┘
+
+```
 Common Fixes
 
 MetaMask: Ensure your MetaMask is connected to Localhost 8545 with Chain ID 1337.
